@@ -21,10 +21,10 @@ This repository archives all code developed this semester: **on-site examination
 
 | Category | Platform | Problems | Code uploaded | Grading |
 |---|---|:---:|:---:|---|
-| 🏫 [On-Site Examinations](#-on-site-examinations) | UVa Online Judge | 40 | 0 / 40 | Regular = required, Bonus = bonus |
+| 🏫 [On-Site Examinations](#-on-site-examinations) | UVa Online Judge | 40 | 30 / 40 | Regular = required, Bonus = bonus |
 | 📖 [Before-Class Exercises](#-before-class-exercises) | LeetCode | 32 | 20 / 32 | All bonus |
 | 🎯 [After-Class Practices](#-after-class-practices) | LeetCode | 32 | 20 / 32 | All bonus |
-| **Total** | | **104** | **40 / 104** | |
+| **Total** | | **104** | **70 / 104** | |
 
 ## 📁 Repository Structure
 
@@ -47,7 +47,7 @@ Folder names follow `Week<week>_<order>_<Platform><problem id>`, e.g. `Week9_16_
 
 ## 🏫 On-Site Examinations
 
-Timed in-class exams. **Regular** problems are required; **Bonus** problems earn extra credit. &nbsp;·&nbsp; **0 / 40** solutions uploaded.
+Timed in-class exams. **Regular** problems are required; **Bonus** problems earn extra credit. &nbsp;·&nbsp; **30 / 40** solutions uploaded.
 
 <details open>
 <summary><b>Show all 40 problems</b></summary>
@@ -58,40 +58,40 @@ Timed in-class exams. **Regular** problems are required; **Bonus** problems earn
 | 1 | [UVa 10071. Back to High School Physics](https://onlinejudge.org/external/100/10071.pdf) | Regular | 🚧 | [README](./On-Site_Examinations/Week1_02_UVa10071/README.md) |
 | 1 | [UVa 10300. Ecological Premium](https://onlinejudge.org/external/103/10300.pdf) | Bonus | 🚧 | [README](./On-Site_Examinations/Week1_03_UVa10300/README.md) |
 | 1 | [UVa 11984. A Change in Thermal Unit](https://onlinejudge.org/external/119/11984.pdf) | Bonus | 🚧 | [README](./On-Site_Examinations/Week1_04_UVa11984/README.md) |
-| 2 | [UVa 11172. Relational Operators](https://onlinejudge.org/external/111/11172.pdf) | Regular | 🚧 | [README](./On-Site_Examinations/Week2_05_UVa11172/README.md) |
-| 2 | [UVa 11727. Cost Cutting](https://onlinejudge.org/external/117/11727.pdf) | Regular | 🚧 | [README](./On-Site_Examinations/Week2_06_UVa11727/README.md) |
-| 2 | [UVa 11498. Division of Nlogonia](https://onlinejudge.org/external/114/11498.pdf) | Bonus | 🚧 | [README](./On-Site_Examinations/Week2_07_UVa11498/README.md) |
-| 2 | [UVa 11455. Behold my quadrangle](https://onlinejudge.org/external/114/11455.pdf) | Bonus | 🚧 | [README](./On-Site_Examinations/Week2_08_UVa11455/README.md) |
-| 3 | [UVa 11332. Summing Digits](https://onlinejudge.org/external/113/11332.pdf) | Regular | 🚧 | [README](./On-Site_Examinations/Week3_09_UVa11332/README.md) |
-| 3 | [UVa 1225. Digit Counting](https://onlinejudge.org/external/12/1225.pdf) | Regular | 🚧 | [README](./On-Site_Examinations/Week3_10_UVa1225/README.md) |
-| 3 | [UVa 10035. Primary Arithmetic](https://onlinejudge.org/external/100/10035.pdf) | Bonus | 🚧 | [README](./On-Site_Examinations/Week3_11_UVa10035/README.md) |
-| 3 | [UVa 10170. The Hotel with Infinite Rooms](https://onlinejudge.org/external/101/10170.pdf) | Bonus | 🚧 | [README](./On-Site_Examinations/Week3_12_UVa10170/README.md) |
-| 4 | [UVa 11677. Alarm Clock](https://onlinejudge.org/external/116/11677.pdf) | Regular | 🚧 | [README](./On-Site_Examinations/Week4_13_UVa11677/README.md) |
-| 4 | [UVa 12468. Zapping](https://onlinejudge.org/external/124/12468.pdf) | Regular | 🚧 | [README](./On-Site_Examinations/Week4_14_UVa12468/README.md) |
-| 4 | [UVa 579. Clock Hands](https://onlinejudge.org/external/5/579.pdf) | Bonus | 🚧 | [README](./On-Site_Examinations/Week4_15_UVa579/README.md) |
+| 2 | [UVa 11172. Relational Operators](https://onlinejudge.org/external/111/11172.pdf) | Regular | ✅ [`main.cpp`](./On-Site_Examinations/Week2_05_UVa11172/src/main.cpp) | [README](./On-Site_Examinations/Week2_05_UVa11172/README.md) |
+| 2 | [UVa 11727. Cost Cutting](https://onlinejudge.org/external/117/11727.pdf) | Regular | ✅ [`main.cpp`](./On-Site_Examinations/Week2_06_UVa11727/src/main.cpp) | [README](./On-Site_Examinations/Week2_06_UVa11727/README.md) |
+| 2 | [UVa 11498. Division of Nlogonia](https://onlinejudge.org/external/114/11498.pdf) | Bonus | ✅ [`main.cpp`](./On-Site_Examinations/Week2_07_UVa11498/src/main.cpp) | [README](./On-Site_Examinations/Week2_07_UVa11498/README.md) |
+| 2 | [UVa 11455. Behold my quadrangle](https://onlinejudge.org/external/114/11455.pdf) | Bonus | ✅ [`main.cpp`](./On-Site_Examinations/Week2_08_UVa11455/src/main.cpp) | [README](./On-Site_Examinations/Week2_08_UVa11455/README.md) |
+| 3 | [UVa 11332. Summing Digits](https://onlinejudge.org/external/113/11332.pdf) | Regular | ✅ [`main.cpp`](./On-Site_Examinations/Week3_09_UVa11332/src/main.cpp) | [README](./On-Site_Examinations/Week3_09_UVa11332/README.md) |
+| 3 | [UVa 1225. Digit Counting](https://onlinejudge.org/external/12/1225.pdf) | Regular | ✅ [`main.cpp`](./On-Site_Examinations/Week3_10_UVa1225/src/main.cpp) | [README](./On-Site_Examinations/Week3_10_UVa1225/README.md) |
+| 3 | [UVa 10035. Primary Arithmetic](https://onlinejudge.org/external/100/10035.pdf) | Bonus | ✅ [`main.cpp`](./On-Site_Examinations/Week3_11_UVa10035/src/main.cpp) | [README](./On-Site_Examinations/Week3_11_UVa10035/README.md) |
+| 3 | [UVa 10170. The Hotel with Infinite Rooms](https://onlinejudge.org/external/101/10170.pdf) | Bonus | ✅ [`main.cpp`](./On-Site_Examinations/Week3_12_UVa10170/src/main.cpp) | [README](./On-Site_Examinations/Week3_12_UVa10170/README.md) |
+| 4 | [UVa 11677. Alarm Clock](https://onlinejudge.org/external/116/11677.pdf) | Regular | ✅ [`main.cpp`](./On-Site_Examinations/Week4_13_UVa11677/src/main.cpp) | [README](./On-Site_Examinations/Week4_13_UVa11677/README.md) |
+| 4 | [UVa 12468. Zapping](https://onlinejudge.org/external/124/12468.pdf) | Regular | ✅ [`main.cpp`](./On-Site_Examinations/Week4_14_UVa12468/src/main.cpp) | [README](./On-Site_Examinations/Week4_14_UVa12468/README.md) |
+| 4 | [UVa 579. Clock Hands](https://onlinejudge.org/external/5/579.pdf) | Bonus | ✅ [`main.cpp`](./On-Site_Examinations/Week4_15_UVa579/src/main.cpp) | [README](./On-Site_Examinations/Week4_15_UVa579/README.md) |
 | 4 | [UVa 10221. Satellites](https://onlinejudge.org/external/102/10221.pdf) | Bonus | 🚧 | [README](./On-Site_Examinations/Week4_16_UVa10221/README.md) |
-| 5 | [UVa 11461. Square Numbers](https://onlinejudge.org/external/114/11461.pdf) | Regular | 🚧 | [README](./On-Site_Examinations/Week5_17_UVa11461/README.md) |
-| 5 | [UVa 11388. GCD LCM](https://onlinejudge.org/external/113/11388.pdf) | Regular | 🚧 | [README](./On-Site_Examinations/Week5_18_UVa11388/README.md) |
-| 5 | [UVa 11417. GCD](https://onlinejudge.org/external/114/11417.pdf) | Bonus | 🚧 | [README](./On-Site_Examinations/Week5_19_UVa11417/README.md) |
-| 5 | [UVa 11827. Maximum GCD](https://onlinejudge.org/external/118/11827.pdf) | Bonus | 🚧 | [README](./On-Site_Examinations/Week5_20_UVa11827/README.md) |
-| 6 | [UVa 11185. Ternary](https://onlinejudge.org/external/111/11185.pdf) | Regular | 🚧 | [README](./On-Site_Examinations/Week6_21_UVa11185/README.md) |
-| 6 | [UVa 10931. Parity](https://onlinejudge.org/external/109/10931.pdf) | Regular | 🚧 | [README](./On-Site_Examinations/Week6_22_UVa10931/README.md) |
-| 6 | [UVa 10019. Funny Encryption Method](https://onlinejudge.org/external/100/10019.pdf) | Bonus | 🚧 | [README](./On-Site_Examinations/Week6_23_UVa10019/README.md) |
-| 6 | [UVa 10473. Simple Base Conversion](https://onlinejudge.org/external/104/10473.pdf) | Bonus | 🚧 | [README](./On-Site_Examinations/Week6_24_UVa10473/README.md) |
-| 7 | [UVa 11799. Horror Dash](https://onlinejudge.org/external/117/11799.pdf) | Regular | 🚧 | [README](./On-Site_Examinations/Week7_25_UVa11799/README.md) |
-| 7 | [UVa 11364. Optimal Parking](https://onlinejudge.org/external/113/11364.pdf) | Regular | 🚧 | [README](./On-Site_Examinations/Week7_26_UVa11364/README.md) |
+| 5 | [UVa 11461. Square Numbers](https://onlinejudge.org/external/114/11461.pdf) | Regular | ✅ [`main.cpp`](./On-Site_Examinations/Week5_17_UVa11461/src/main.cpp) | [README](./On-Site_Examinations/Week5_17_UVa11461/README.md) |
+| 5 | [UVa 11388. GCD LCM](https://onlinejudge.org/external/113/11388.pdf) | Regular | ✅ [`main.cpp`](./On-Site_Examinations/Week5_18_UVa11388/src/main.cpp) | [README](./On-Site_Examinations/Week5_18_UVa11388/README.md) |
+| 5 | [UVa 11417. GCD](https://onlinejudge.org/external/114/11417.pdf) | Bonus | ✅ [`main.cpp`](./On-Site_Examinations/Week5_19_UVa11417/src/main.cpp) | [README](./On-Site_Examinations/Week5_19_UVa11417/README.md) |
+| 5 | [UVa 11827. Maximum GCD](https://onlinejudge.org/external/118/11827.pdf) | Bonus | ✅ [`main.cpp`](./On-Site_Examinations/Week5_20_UVa11827/src/main.cpp) | [README](./On-Site_Examinations/Week5_20_UVa11827/README.md) |
+| 6 | [UVa 11185. Ternary](https://onlinejudge.org/external/111/11185.pdf) | Regular | ✅ [`main.cpp`](./On-Site_Examinations/Week6_21_UVa11185/src/main.cpp) | [README](./On-Site_Examinations/Week6_21_UVa11185/README.md) |
+| 6 | [UVa 10931. Parity](https://onlinejudge.org/external/109/10931.pdf) | Regular | ✅ [`main.cpp`](./On-Site_Examinations/Week6_22_UVa10931/src/main.cpp) | [README](./On-Site_Examinations/Week6_22_UVa10931/README.md) |
+| 6 | [UVa 10019. Funny Encryption Method](https://onlinejudge.org/external/100/10019.pdf) | Bonus | ✅ [`main.cpp`](./On-Site_Examinations/Week6_23_UVa10019/src/main.cpp) | [README](./On-Site_Examinations/Week6_23_UVa10019/README.md) |
+| 6 | [UVa 10473. Simple Base Conversion](https://onlinejudge.org/external/104/10473.pdf) | Bonus | ✅ [`main.cpp`](./On-Site_Examinations/Week6_24_UVa10473/src/main.cpp) | [README](./On-Site_Examinations/Week6_24_UVa10473/README.md) |
+| 7 | [UVa 11799. Horror Dash](https://onlinejudge.org/external/117/11799.pdf) | Regular | ✅ [`main.cpp`](./On-Site_Examinations/Week7_25_UVa11799/src/main.cpp) | [README](./On-Site_Examinations/Week7_25_UVa11799/README.md) |
+| 7 | [UVa 11364. Optimal Parking](https://onlinejudge.org/external/113/11364.pdf) | Regular | ✅ [`main.cpp`](./On-Site_Examinations/Week7_26_UVa11364/src/main.cpp) | [README](./On-Site_Examinations/Week7_26_UVa11364/README.md) |
 | 7 | [UVa 10474. Where is the Marble?](https://onlinejudge.org/external/104/10474.pdf) | Bonus | 🚧 | [README](./On-Site_Examinations/Week7_27_UVa10474/README.md) |
-| 7 | [UVa 299. Train Swapping](https://onlinejudge.org/external/2/299.pdf) | Bonus | 🚧 | [README](./On-Site_Examinations/Week7_28_UVa299/README.md) |
-| 8 | [UVa 11547. Automatic Answer](https://onlinejudge.org/external/115/11547.pdf) | Midterm (Easy) | 🚧 | [README](./On-Site_Examinations/Week8_29_UVa11547/README.md) |
-| 8 | [UVa 11461. Square Numbers](https://onlinejudge.org/external/114/11461.pdf) | Midterm (Easy) | 🚧 | [README](./On-Site_Examinations/Week8_30_UVa11461/README.md) |
-| 8 | [UVa 10346. Peter's Smokes](https://onlinejudge.org/external/103/10346.pdf) | Midterm (Regular) | 🚧 | [README](./On-Site_Examinations/Week8_31_UVa10346/README.md) |
+| 7 | [UVa 299. Train Swapping](https://onlinejudge.org/external/2/299.pdf) | Bonus | ✅ [`main.cpp`](./On-Site_Examinations/Week7_28_UVa299/src/main.cpp) | [README](./On-Site_Examinations/Week7_28_UVa299/README.md) |
+| 8 | [UVa 11547. Automatic Answer](https://onlinejudge.org/external/115/11547.pdf) | Midterm (Easy) | ✅ [`main.cpp`](./On-Site_Examinations/Week8_29_UVa11547/src/main.cpp) | [README](./On-Site_Examinations/Week8_29_UVa11547/README.md) |
+| 8 | [UVa 11461. Square Numbers](https://onlinejudge.org/external/114/11461.pdf) | Midterm (Easy) | ✅ [`main.cpp`](./On-Site_Examinations/Week8_30_UVa11461/src/main.cpp) | [README](./On-Site_Examinations/Week8_30_UVa11461/README.md) |
+| 8 | [UVa 10346. Peter's Smokes](https://onlinejudge.org/external/103/10346.pdf) | Midterm (Regular) | ✅ [`main.cpp`](./On-Site_Examinations/Week8_31_UVa10346/src/main.cpp) | [README](./On-Site_Examinations/Week8_31_UVa10346/README.md) |
 | 8 | [UVa 11559. Event Planning](https://onlinejudge.org/external/115/11559.pdf) | Midterm (Regular) | 🚧 | [README](./On-Site_Examinations/Week8_32_UVa11559/README.md) |
-| 8 | [UVa 10929. You can say 11](https://onlinejudge.org/external/109/10929.pdf) | Midterm (Regular) | 🚧 | [README](./On-Site_Examinations/Week8_33_UVa10929/README.md) |
+| 8 | [UVa 10929. You can say 11](https://onlinejudge.org/external/109/10929.pdf) | Midterm (Regular) | ✅ [`main.cpp`](./On-Site_Examinations/Week8_33_UVa10929/src/main.cpp) | [README](./On-Site_Examinations/Week8_33_UVa10929/README.md) |
 | 8 | [UVa 10193. All You Need Is Love](https://onlinejudge.org/external/101/10193.pdf) | Midterm (Advanced) | 🚧 | [README](./On-Site_Examinations/Week8_34_UVa10193/README.md) |
-| 8 | [UVa 10327. Flip Sort](https://onlinejudge.org/external/103/10327.pdf) | Midterm (Advanced) | 🚧 | [README](./On-Site_Examinations/Week8_35_UVa10327/README.md) |
-| 8 | [UVa 10394. Twin Primes](https://onlinejudge.org/external/103/10394.pdf) | Midterm (Elite) | 🚧 | [README](./On-Site_Examinations/Week8_36_UVa10394/README.md) |
-| 9 | [UVa 494. Kindergarten Counting Game](https://onlinejudge.org/external/4/494.pdf) | Regular | 🚧 | [README](./On-Site_Examinations/Week9_37_UVa494/README.md) |
-| 9 | [UVa 10008. What's Cryptanalysis?](https://onlinejudge.org/external/100/10008.pdf) | Regular | 🚧 | [README](./On-Site_Examinations/Week9_38_UVa10008/README.md) |
+| 8 | [UVa 10327. Flip Sort](https://onlinejudge.org/external/103/10327.pdf) | Midterm (Advanced) | ✅ [`main.cpp`](./On-Site_Examinations/Week8_35_UVa10327/src/main.cpp) | [README](./On-Site_Examinations/Week8_35_UVa10327/README.md) |
+| 8 | [UVa 10394. Twin Primes](https://onlinejudge.org/external/103/10394.pdf) | Midterm (Elite) | ✅ [`main.cpp`](./On-Site_Examinations/Week8_36_UVa10394/src/main.cpp) | [README](./On-Site_Examinations/Week8_36_UVa10394/README.md) |
+| 9 | [UVa 494. Kindergarten Counting Game](https://onlinejudge.org/external/4/494.pdf) | Regular | ✅ [`main.cpp`](./On-Site_Examinations/Week9_37_UVa494/src/main.cpp) | [README](./On-Site_Examinations/Week9_37_UVa494/README.md) |
+| 9 | [UVa 10008. What's Cryptanalysis?](https://onlinejudge.org/external/100/10008.pdf) | Regular | ✅ [`main.cpp`](./On-Site_Examinations/Week9_38_UVa10008/src/main.cpp) | [README](./On-Site_Examinations/Week9_38_UVa10008/README.md) |
 | 9 | [UVa 10062. Tell me the frequencies!](https://onlinejudge.org/external/100/10062.pdf) | Bonus | 🚧 | [README](./On-Site_Examinations/Week9_39_UVa10062/README.md) |
 | 9 | [UVa 10222. Decode the Mad man](https://onlinejudge.org/external/102/10222.pdf) | Bonus | 🚧 | [README](./On-Site_Examinations/Week9_40_UVa10222/README.md) |
 
