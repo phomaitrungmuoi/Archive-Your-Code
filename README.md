@@ -17,7 +17,7 @@
 | **Course ID** | 11501_CI001 | **Student ID** | s1141546 |
 | **Course Name** | C++ Programming Laboratory (I) | **Name** | 黃泰英 |
 | **Instructor** | Yu-Feng Huang | **E-mail** | [s1141546@mail.yzu.edu.tw](mailto:s1141546@mail.yzu.edu.tw) |
-| | | **Website** | [phomaitrungmuoi.github.io](https://phomaitrungmuoi.github.io/) |
+| **Department** | 資訊工程 一年級 | **Website** | [phomaitrungmuoi.github.io](https://phomaitrungmuoi.github.io/) |
 
 ## 📖 About
 
