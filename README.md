@@ -17,7 +17,7 @@
 | **Course ID** | 11501_CI001 | **Student ID** | s1141546 |
 | **Course Name** | C++ Programming Laboratory (I) | **Name** | 黃泰英 |
 | **Instructor** | Yu-Feng Huang | **E-mail** | [s1141546@mail.yzu.edu.tw](mailto:s1141546@mail.yzu.edu.tw) |
-| **Department** | 資訊工程 一年級 | **Website** | [phomaitrungmuoi.github.io](https://phomaitrungmuoi.github.io/) |
+| **Department** | 資訊工程 一年級 | **Website** | [phomaitrungmuoi.github.io/taiying-world](https://phomaitrungmuoi.github.io/taiying-world/) |
 
 ## 📖 About
 
@@ -30,10 +30,10 @@ This repository archives all code developed this semester: **on-site examination
 
 | Category | Platform | Problems | Code uploaded | Grading |
 |---|---|:---:|:---:|---|
-| 🏫 [On-Site Examinations](#-on-site-examinations) | UVa Online Judge | 40 | 30 / 40 | Regular = required, Bonus = bonus |
+| 🏫 [On-Site Examinations](#-on-site-examinations) | UVa Online Judge | 40 | 32 / 40 | Regular = required, Bonus = bonus |
 | 📖 [Before-Class Exercises](#-before-class-exercises) | LeetCode | 32 | 20 / 32 | All bonus |
 | 🎯 [After-Class Practices](#-after-class-practices) | LeetCode | 32 | 20 / 32 | All bonus |
-| **Total** | | **104** | **70 / 104** | |
+| **Total** | | **104** | **72 / 104** | |
 
 ## 📁 Repository Structure
 
@@ -56,15 +56,15 @@ Folder names follow `Week<week>_<order>_<Platform><problem id>`, e.g. `Week9_16_
 
 ## 🏫 On-Site Examinations
 
-Timed in-class exams. **Regular** problems are required; **Bonus** problems earn extra credit. &nbsp;·&nbsp; **30 / 40** solutions uploaded.
+Timed in-class exams. **Regular** problems are required; **Bonus** problems earn extra credit. &nbsp;·&nbsp; **32 / 40** solutions uploaded.
 
 <details open>
 <summary><b>Show all 40 problems</b></summary>
 
 | Week | Problem | Type | Code | Review |
 |:---:|---|---|:---:|:---:|
-| 1 | [UVa 10055. Hashmat the Brave Warrior](https://onlinejudge.org/external/100/10055.pdf) | Regular | 🚧 | [README](./On-Site_Examinations/Week1_01_UVa10055/README.md) |
-| 1 | [UVa 10071. Back to High School Physics](https://onlinejudge.org/external/100/10071.pdf) | Regular | 🚧 | [README](./On-Site_Examinations/Week1_02_UVa10071/README.md) |
+| 1 | [UVa 10055. Hashmat the Brave Warrior](https://onlinejudge.org/external/100/10055.pdf) | Regular | ✅ [`main.cpp`](./On-Site_Examinations/Week1_01_UVa10055/src/main.cpp) | [README](./On-Site_Examinations/Week1_01_UVa10055/README.md) |
+| 1 | [UVa 10071. Back to High School Physics](https://onlinejudge.org/external/100/10071.pdf) | Regular | ✅ [`main.cpp`](./On-Site_Examinations/Week1_02_UVa10071/src/main.cpp) | [README](./On-Site_Examinations/Week1_02_UVa10071/README.md) |
 | 1 | [UVa 10300. Ecological Premium](https://onlinejudge.org/external/103/10300.pdf) | Bonus | 🚧 | [README](./On-Site_Examinations/Week1_03_UVa10300/README.md) |
 | 1 | [UVa 11984. A Change in Thermal Unit](https://onlinejudge.org/external/119/11984.pdf) | Bonus | 🚧 | [README](./On-Site_Examinations/Week1_04_UVa11984/README.md) |
 | 2 | [UVa 11172. Relational Operators](https://onlinejudge.org/external/111/11172.pdf) | Regular | ✅ [`main.cpp`](./On-Site_Examinations/Week2_05_UVa11172/src/main.cpp) | [README](./On-Site_Examinations/Week2_05_UVa11172/README.md) |
