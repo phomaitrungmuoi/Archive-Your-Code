@@ -4,7 +4,7 @@
 
 **Assignment II — every problem solved this semester, archived with its own code review.**
 
-![Language](https://img.shields.io/badge/language-C%2B%2B-00599C?logo=cplusplus&logoColor=white) ![LeetCode](https://img.shields.io/badge/LeetCode-64%20problems-FFA116?logo=leetcode&logoColor=white) ![UVa](https://img.shields.io/badge/UVa%20Online%20Judge-40%20problems-8A2BE2) ![Problems](https://img.shields.io/badge/problems-104-blue)
+![Language](https://img.shields.io/badge/language-C%2B%2B-00599C?logo=cplusplus&logoColor=white) ![LeetCode](https://img.shields.io/badge/LeetCode-64%20problems-FFA116?logo=leetcode&logoColor=white) ![UVa](https://img.shields.io/badge/UVa%20Online%20Judge-48%20problems-8A2BE2) ![Problems](https://img.shields.io/badge/problems-112-blue)
 
 </div>
 
@@ -30,10 +30,10 @@ This repository archives all code developed this semester: **on-site examination
 
 | Category | Platform | Problems | Code uploaded | Grading |
 |---|---|:---:|:---:|---|
-| 🏫 [On-Site Examinations](#-on-site-examinations) | UVa Online Judge | 40 | 32 / 40 | Regular = required, Bonus = bonus |
+| 🏫 [On-Site Examinations](#-on-site-examinations) | UVa Online Judge | 48 | 32 / 48 | Regular = required, Bonus = bonus |
 | 📖 [Before-Class Exercises](#-before-class-exercises) | LeetCode | 32 | 20 / 32 | All bonus |
 | 🎯 [After-Class Practices](#-after-class-practices) | LeetCode | 32 | 20 / 32 | All bonus |
-| **Total** | | **104** | **72 / 104** | |
+| **Total** | | **112** | **72 / 112** | |
 
 ## 📁 Repository Structure
 
@@ -56,10 +56,10 @@ Folder names follow `Week<week>_<order>_<Platform><problem id>`, e.g. `Week9_16_
 
 ## 🏫 On-Site Examinations
 
-Timed in-class exams. **Regular** problems are required; **Bonus** problems earn extra credit. &nbsp;·&nbsp; **32 / 40** solutions uploaded.
+Timed in-class exams. **Regular** problems are required; **Bonus** problems earn extra credit. &nbsp;·&nbsp; **32 / 48** solutions uploaded.
 
 <details open>
-<summary><b>Show all 40 problems</b></summary>
+<summary><b>Show all 48 problems</b></summary>
 
 | Week | Problem | Type | Code | Review |
 |:---:|---|---|:---:|:---:|
@@ -103,6 +103,14 @@ Timed in-class exams. **Regular** problems are required; **Bonus** problems earn
 | 9 | [UVa 10008. What's Cryptanalysis?](https://onlinejudge.org/external/100/10008.pdf) | Regular | ✅ [`main.cpp`](./On-Site_Examinations/Week9_38_UVa10008/src/main.cpp) | [README](./On-Site_Examinations/Week9_38_UVa10008/README.md) |
 | 9 | [UVa 10062. Tell me the frequencies!](https://onlinejudge.org/external/100/10062.pdf) | Bonus | 🚧 | [README](./On-Site_Examinations/Week9_39_UVa10062/README.md) |
 | 9 | [UVa 10222. Decode the Mad man](https://onlinejudge.org/external/102/10222.pdf) | Bonus | 🚧 | [README](./On-Site_Examinations/Week9_40_UVa10222/README.md) |
+| 10 | [UVa 458. The Decoder](https://onlinejudge.org/external/4/458.pdf) | Regular | 🚧 | [README](./On-Site_Examinations/Week10_41_UVa458/README.md) |
+| 10 | [UVa 272. TeX Quotes](https://onlinejudge.org/external/2/272.pdf) | Regular | 🚧 | [README](./On-Site_Examinations/Week10_42_UVa272/README.md) |
+| 10 | [UVa 401. Palindromes](https://onlinejudge.org/external/4/401.pdf) | Bonus | 🚧 | [README](./On-Site_Examinations/Week10_43_UVa401/README.md) |
+| 10 | [UVa 455. Periodic Strings](https://onlinejudge.org/external/4/455.pdf) | Bonus | 🚧 | [README](./On-Site_Examinations/Week10_44_UVa455/README.md) |
+| 11 | [UVa 10282. BabelFish](https://onlinejudge.org/external/102/10282.pdf) | Regular | 🚧 | [README](./On-Site_Examinations/Week11_45_UVa10282/README.md) |
+| 11 | [UVa 496. Simply Subsets](https://onlinejudge.org/external/4/496.pdf) | Regular | 🚧 | [README](./On-Site_Examinations/Week11_46_UVa496/README.md) |
+| 11 | [UVa 10226. Hardwood Species](https://onlinejudge.org/external/102/10226.pdf) | Bonus | 🚧 | [README](./On-Site_Examinations/Week11_47_UVa10226/README.md) |
+| 11 | [UVa 11233. Deli Deli](https://onlinejudge.org/external/112/11233.pdf) | Bonus | 🚧 | [README](./On-Site_Examinations/Week11_48_UVa11233/README.md) |
 
 </details>
 
@@ -135,18 +143,18 @@ Warm-up problems solved before each class. All problems are bonus. &nbsp;·&nbsp
 | 10 | [557. Reverse Words in a String III](https://leetcode.com/problems/reverse-words-in-a-string-iii/) | Bonus | ✅ [`main.cpp`](./Before-Class_Exercises/Week10_18_LeetCode557/src/main.cpp) | [README](./Before-Class_Exercises/Week10_18_LeetCode557/README.md) |
 | 11 | [217. Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Bonus | ✅ [`main.cpp`](./Before-Class_Exercises/Week11_19_LeetCode217/src/main.cpp) | [README](./Before-Class_Exercises/Week11_19_LeetCode217/README.md) |
 | 11 | [349. Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | Bonus | ✅ [`main.cpp`](./Before-Class_Exercises/Week11_20_LeetCode349/src/main.cpp) | [README](./Before-Class_Exercises/Week11_20_LeetCode349/README.md) |
-| 12 | [1572. Matrix Diagonal Sum](https://leetcode.com/problems/matrix-diagonal-sum/) | Bonus | 🚧 | [README](./Before-Class_Exercises/Week12_21_LeetCode1572/README.md) |
-| 12 | [867. Transpose Matrix](https://leetcode.com/problems/transpose-matrix/) | Bonus | 🚧 | [README](./Before-Class_Exercises/Week12_22_LeetCode867/README.md) |
-| 13 | [657. Robot Return to Origin](https://leetcode.com/problems/robot-return-to-origin/) | Bonus | 🚧 | [README](./Before-Class_Exercises/Week13_23_LeetCode657/README.md) |
-| 13 | [682. Baseball Game](https://leetcode.com/problems/baseball-game/) | Bonus | 🚧 | [README](./Before-Class_Exercises/Week13_24_LeetCode682/README.md) |
-| 14 | [2164. Sort Even and Odd Indices Independently](https://leetcode.com/problems/sort-even-and-odd-indices-independently/) | Bonus | 🚧 | [README](./Before-Class_Exercises/Week14_25_LeetCode2164/README.md) |
+| 12 | [1480. Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Bonus | 🚧 | [README](./Before-Class_Exercises/Week12_21_LeetCode1480/README.md) |
+| 12 | [1920. Build Array from Permutation](https://leetcode.com/problems/build-array-from-permutation/) | Bonus | 🚧 | [README](./Before-Class_Exercises/Week12_22_LeetCode1920/README.md) |
+| 13 | [1108. Defanging an IP Address](https://leetcode.com/problems/defanging-an-ip-address/) | Bonus | 🚧 | [README](./Before-Class_Exercises/Week13_23_LeetCode1108/README.md) |
+| 13 | [2114. Maximum Number of Words Found in Sentences](https://leetcode.com/problems/maximum-number-of-words-found-in-sentences/) | Bonus | 🚧 | [README](./Before-Class_Exercises/Week13_24_LeetCode2114/README.md) |
+| 14 | [1431. Kids With the Greatest Number of Candies](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/) | Bonus | 🚧 | [README](./Before-Class_Exercises/Week14_25_LeetCode1431/README.md) |
 | 14 | [1365. How Many Numbers Are Smaller Than the Current Number](https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/) | Bonus | 🚧 | [README](./Before-Class_Exercises/Week14_26_LeetCode1365/README.md) |
-| 15 | [455. Assign Cookies](https://leetcode.com/problems/assign-cookies/) | Bonus | 🚧 | [README](./Before-Class_Exercises/Week15_27_LeetCode455/README.md) |
-| 15 | [509. Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Bonus | 🚧 | [README](./Before-Class_Exercises/Week15_28_LeetCode509/README.md) |
+| 15 | [2011. Final Value of Variable After Performing Operations](https://leetcode.com/problems/final-value-of-variable-after-performing-operations/) | Bonus | 🚧 | [README](./Before-Class_Exercises/Week15_27_LeetCode2011/README.md) |
+| 15 | [1678. Goal Parser Interpretation](https://leetcode.com/problems/goal-parser-interpretation/) | Bonus | 🚧 | [README](./Before-Class_Exercises/Week15_28_LeetCode1678/README.md) |
 | 17 | [1. Two Sum](https://leetcode.com/problems/two-sum/) | Bonus | 🚧 | [README](./Before-Class_Exercises/Week17_29_LeetCode1/README.md) |
 | 17 | [88. Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Bonus | 🚧 | [README](./Before-Class_Exercises/Week17_30_LeetCode88/README.md) |
-| 18 | [20. Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Bonus | 🚧 | [README](./Before-Class_Exercises/Week18_31_LeetCode20/README.md) |
-| 18 | [225. Implement Stack using Queues](https://leetcode.com/problems/implement-stack-using-queues/) | Bonus | 🚧 | [README](./Before-Class_Exercises/Week18_32_LeetCode225/README.md) |
+| 18 | [27. Remove Element](https://leetcode.com/problems/remove-element/) | Bonus | 🚧 | [README](./Before-Class_Exercises/Week18_31_LeetCode27/README.md) |
+| 18 | [26. Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Bonus | 🚧 | [README](./Before-Class_Exercises/Week18_32_LeetCode26/README.md) |
 
 </details>
 
@@ -179,18 +187,18 @@ Follow-up problems to reinforce each week's topic. All problems are bonus. &nbsp
 | 10 | [459. Repeated Substring Pattern](https://leetcode.com/problems/repeated-substring-pattern/) | Bonus | ✅ [`main.cpp`](./After-Class_Practices/Week10_18_LeetCode459/src/main.cpp) | [README](./After-Class_Practices/Week10_18_LeetCode459/README.md) |
 | 11 | [290. Word Pattern](https://leetcode.com/problems/word-pattern/) | Bonus | ✅ [`main.cpp`](./After-Class_Practices/Week11_19_LeetCode290/src/main.cpp) | [README](./After-Class_Practices/Week11_19_LeetCode290/README.md) |
 | 11 | [205. Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings/) | Bonus | ✅ [`main.cpp`](./After-Class_Practices/Week11_20_LeetCode205/src/main.cpp) | [README](./After-Class_Practices/Week11_20_LeetCode205/README.md) |
-| 12 | [766. Toeplitz Matrix](https://leetcode.com/problems/toeplitz-matrix/) | Bonus | 🚧 | [README](./After-Class_Practices/Week12_21_LeetCode766/README.md) |
-| 12 | [1351. Count Negative Numbers in a Sorted Matrix](https://leetcode.com/problems/count-negative-numbers-in-a-sorted-matrix/) | Bonus | 🚧 | [README](./After-Class_Practices/Week12_22_LeetCode1351/README.md) |
-| 13 | [860. Lemonade Change](https://leetcode.com/problems/lemonade-change/) | Bonus | 🚧 | [README](./After-Class_Practices/Week13_23_LeetCode860/README.md) |
-| 13 | [1700. Number of Students Unable to Eat Lunch](https://leetcode.com/problems/number-of-students-unable-to-eat-lunch/) | Bonus | 🚧 | [README](./After-Class_Practices/Week13_24_LeetCode1700/README.md) |
-| 14 | [1356. Sort Integers by The Number of 1 Bits](https://leetcode.com/problems/sort-integers-by-the-number-of-1-bits/) | Bonus | 🚧 | [README](./After-Class_Practices/Week14_25_LeetCode1356/README.md) |
-| 14 | [1122. Relative Sort Array](https://leetcode.com/problems/relative-sort-array/) | Bonus | 🚧 | [README](./After-Class_Practices/Week14_26_LeetCode1122/README.md) |
-| 15 | [70. Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | Bonus | 🚧 | [README](./After-Class_Practices/Week15_27_LeetCode70/README.md) |
-| 15 | [746. Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/) | Bonus | 🚧 | [README](./After-Class_Practices/Week15_28_LeetCode746/README.md) |
+| 12 | [1929. Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Bonus | 🚧 | [README](./After-Class_Practices/Week12_21_LeetCode1929/README.md) |
+| 12 | [1295. Find Numbers with Even Number of Digits](https://leetcode.com/problems/find-numbers-with-even-number-of-digits/) | Bonus | 🚧 | [README](./After-Class_Practices/Week12_22_LeetCode1295/README.md) |
+| 13 | [58. Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | Bonus | 🚧 | [README](./After-Class_Practices/Week13_23_LeetCode58/README.md) |
+| 13 | [1768. Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) | Bonus | 🚧 | [README](./After-Class_Practices/Week13_24_LeetCode1768/README.md) |
+| 14 | [1512. Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/) | Bonus | 🚧 | [README](./After-Class_Practices/Week14_25_LeetCode1512/README.md) |
+| 14 | [1572. Matrix Diagonal Sum](https://leetcode.com/problems/matrix-diagonal-sum/) | Bonus | 🚧 | [README](./After-Class_Practices/Week14_26_LeetCode1572/README.md) |
+| 15 | [1662. Check If Two String Arrays are Equivalent](https://leetcode.com/problems/check-if-two-string-arrays-are-equivalent/) | Bonus | 🚧 | [README](./After-Class_Practices/Week15_27_LeetCode1662/README.md) |
+| 15 | [867. Transpose Matrix](https://leetcode.com/problems/transpose-matrix/) | Bonus | 🚧 | [README](./After-Class_Practices/Week15_28_LeetCode867/README.md) |
 | 17 | [169. Majority Element](https://leetcode.com/problems/majority-element/) | Bonus | 🚧 | [README](./After-Class_Practices/Week17_29_LeetCode169/README.md) |
 | 17 | [53. Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Bonus | 🚧 | [README](./After-Class_Practices/Week17_30_LeetCode53/README.md) |
-| 18 | [232. Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | Bonus | 🚧 | [README](./After-Class_Practices/Week18_31_LeetCode232/README.md) |
-| 18 | [155. Min Stack](https://leetcode.com/problems/min-stack/) | Bonus | 🚧 | [README](./After-Class_Practices/Week18_32_LeetCode155/README.md) |
+| 18 | [350. Intersection of Two Arrays II](https://leetcode.com/problems/intersection-of-two-arrays-ii/) | Bonus | 🚧 | [README](./After-Class_Practices/Week18_31_LeetCode350/README.md) |
+| 18 | [383. Ransom Note](https://leetcode.com/problems/ransom-note/) | Bonus | 🚧 | [README](./After-Class_Practices/Week18_32_LeetCode383/README.md) |
 
 </details>
 
